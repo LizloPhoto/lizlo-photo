@@ -75,3 +75,16 @@ document.querySelectorAll('.has-sub').forEach(el=>{
   b.addEventListener('click',()=>{const o=el.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2013':'+'});
   document.addEventListener('click',e=>{if(!el.contains(e.target)){el.classList.remove('open');b.setAttribute('aria-expanded',false);b.textContent='+'}});
 });
+
+// ---------- contact form: until a Formspree ID is added, open an email instead ----------
+(function(){
+  const f=document.querySelector('.contact-form');
+  if(!f) return;
+  f.addEventListener('submit',e=>{
+    if(!f.action.includes('YOUR_FORM_ID')) return;
+    e.preventDefault();
+    const d=new FormData(f),lines=[];
+    for(const [k,v] of d.entries()) if(v) lines.push(k[0].toUpperCase()+k.slice(1)+': '+v);
+    location.href='mailto:'+f.dataset.fallbackEmail+'?subject='+encodeURIComponent('New inquiry from '+(d.get('name')||'the website'))+'&body='+encodeURIComponent(lines.join('\n'));
+  });
+})();

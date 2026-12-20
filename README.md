@@ -16,3 +16,6 @@ Your email, phone (for the text icon), Instagram link and handle are placeholder
 
 ## Live Instagram feed
 GitHub Pages can't pull your feed by itself. Make a free feed at behold.so or lightwidget.com, connect your Instagram, and paste the embed code where the comment "Live feed" sits in each page (it replaces the six placeholder tiles).
+
+## Contact form
+`contact.html` has an inquiry form. Until it's connected, pressing Send opens an email to you with the answers filled in. To receive submissions directly: make a free form at formspree.io, copy its ID, and replace `YOUR_FORM_ID` in contact.html.

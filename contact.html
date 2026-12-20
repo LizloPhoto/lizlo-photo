@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Lizlo Photo</title>
+<meta name="description" content="Lizlo Photo — portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Italiana&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..700,100,1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact-page">
+<header class="site-header">
+  <a class="brand" href="index.html">Lizlo<small class="caps">Photo</small></a>
+  <nav class="nav caps">
+    <div class="has-sub">
+      <a href="index.html#work">Work</a><button class="sub-toggle" aria-expanded="false" aria-label="Show work categories">+</button>
+      <ul class="sub">
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="portraits.html">Portraits</a></li>
+        <li><a href="commercial.html">Commercial</a></li>
+        <li><a href="events.html">Events</a></li>
+      </ul>
+    </div>
+    <a href="about.html">About</a>
+    <a href="index.html#reviews">Reviews</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main class="contact-main">
+  <div class="contact-grid">
+    <section class="contact-form-col">
+      <h1 class="contact-title">Get in touch</h1>
+      <p class="contact-intro">Tell me a little about you and what you have in mind. I read every note and reply within two days.</p>
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-fallback-email="hello@example.com">
+        <label><span>Your first &amp; last name *</span><input name="name" required autocomplete="name"></label>
+        <label><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
+        <label><span>Phone number</span><input type="tel" name="phone" autocomplete="tel"></label>
+        <div class="two">
+          <label><span>Date (if you have one)</span><input name="date" placeholder="mm / dd / yyyy"></label>
+          <label><span>Location</span><input name="location"></label>
+        </div>
+        <label><span>What kind of session? *</span>
+          <select name="session" required>
+            <option value="">Select one</option>
+            <option>Personal</option><option>Portraits</option><option>Commercial</option><option>Events</option><option>Something else</option>
+          </select>
+        </label>
+        <fieldset><legend>Where are you in planning?</legend>
+          <label class="check"><input type="radio" name="stage" value="Ready to book"> Ready to book</label>
+          <label class="check"><input type="radio" name="stage" value="Would love to know more"> Would love to know more</label>
+          <label class="check"><input type="radio" name="stage" value="Just looking around"> Just looking around</label>
+        </fieldset>
+        <label><span>Tell me about you and your vision *</span><textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn-outline caps">Send message</button>
+        <p class="form-note" hidden></p>
+      </form>
+    </section>
+    <aside class="contact-side">
+      <figure class="lace"><img src="images/photo-08.jpg" alt="Placeholder photo"></figure>
+      <dl class="contact-details caps">
+        <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+        <dt>Text</dt><dd><a href="sms:+10000000000">+10000000000</a></dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/" target="_blank" rel="noopener">@yourhandle</a></dd>
+      </dl>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer caps">
+  <span>&copy; 2026 Lizlo Photo</span>
+  <span><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="mailto:hello@example.com">hello@example.com</a></span>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

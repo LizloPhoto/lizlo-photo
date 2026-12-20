@@ -1,7 +1,7 @@
 /* Lizlo — first draft. Palette and type live in :root so they're easy to tune. */
 :root{
   --cream:#F8F5EE; --paper:#EFEBE1; --slate:#8E979C; --slate-deep:#6A7378;
-  --olive:#656544; --burgundy:#6E2F36; --wine:#74434A; --ink:#2F2B27; --ink-soft:#6B635A;
+  --olive:#656544; --burgundy:#94492F; --sienna:#94492F; --sienna-deep:#7A3B25; --ink:#2F2B27; --ink-soft:#6B635A;
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --script:"Pinyon Script","Snell Roundhand",cursive;
   --logo:"Italiana","Cormorant Garamond",serif; /* stand-in for Coriander until a web license is bought */
@@ -82,7 +82,7 @@ a{color:inherit;text-decoration:none}
 .inquire h2{font-family:var(--whimsy);font-weight:600;text-transform:uppercase;font-optical-sizing:auto;font-variation-settings:'SOFT' 100,'WONK' 1;font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.08;margin:18px 0 22px}
 .inquire p{opacity:.85}
 .btn{display:inline-block;margin-top:38px;padding:16px 38px;background:var(--burgundy);color:var(--cream);transition:background .4s}
-.btn:hover{background:#56232A}
+.btn:hover{background:var(--sienna-deep)}
 
 .site-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:34px 5vw;color:var(--ink-soft)}
 
@@ -132,10 +132,18 @@ a{color:inherit;text-decoration:none}
 .pf img{width:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .pf:hover img{transform:scale(1.03)}
 .pf span{display:block;text-align:right;font-style:italic;font-size:1.05rem;letter-spacing:.06em;margin-top:12px;opacity:.9}
-.pf-1 img{aspect-ratio:4/5}
+.pf-1 img{aspect-ratio:3/2}
 .pf-2{margin-top:90px}.pf-2 img{aspect-ratio:1/1}
-.pf-3 img{aspect-ratio:3/4}
+.pf-3 img{aspect-ratio:3/2}
 .pf-4{margin-top:140px}.pf-4 img{aspect-ratio:4/5}
+
+/* frames: cream line (Personal, Commercial), lace (Portraits, Events) */
+.line-frame{outline:1.5px solid var(--cream);outline-offset:7px}
+.lace{border:34px solid transparent;border-image:url(../images/lace.svg) 40 round;margin:-18px}
+.pf-grid{align-items:center}
+.pf-1,.pf-3{align-self:start}
+.pf-1{margin-top:40px}
+.pf-3{margin-top:120px}
 
 /* category pages */
 .hero.gallery{min-height:auto;padding-top:10px}
@@ -143,7 +151,7 @@ a{color:inherit;text-decoration:none}
 .more a:hover{color:var(--ink)}
 
 /* bottom row of the first screen: email, icons, place */
-.hero-foot{width:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-top:34px;color:var(--ink-soft)}
+.hero-foot{width:100%;display:flex;justify-content:center;margin-top:30px;color:var(--ink-soft)}
 .hf-mail{justify-self:start;text-transform:none;letter-spacing:.08em;font-size:.85rem;border-bottom:1px solid rgba(70,58,50,.35);padding-bottom:2px}
 .hf-place{justify-self:end}
 .icons{display:flex;gap:26px}
@@ -160,6 +168,38 @@ a{color:inherit;text-decoration:none}
 .insta-grid img{aspect-ratio:1/1;object-fit:cover;width:100%;transition:transform 1s var(--ease),opacity .4s}
 .insta-grid a:hover img{transform:scale(1.04);opacity:.9}
 
+/* contact page */
+body.contact-page{background:var(--sienna);color:var(--cream)}
+body.contact-page .site-header{color:var(--cream)}
+body.contact-page .site-header.scrolled{background:rgba(148,73,47,.97);border-bottom-color:rgba(248,245,238,.25)}
+body.contact-page .site-footer{color:rgba(248,245,238,.75)}
+.contact-main{padding:150px 6vw 90px}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:7vw;max-width:1180px;margin:0 auto;align-items:start}
+.contact-title{font-family:var(--whimsy);font-weight:600;text-transform:uppercase;font-variation-settings:'SOFT' 100,'WONK' 1;font-size:clamp(2.4rem,5vw,3.8rem);line-height:1}
+.contact-intro{margin:18px 0 46px;max-width:470px;opacity:.9}
+.contact-form{display:grid;gap:30px}
+.contact-form .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.contact-form label>span,.contact-form legend{display:block;font-style:italic;font-size:.92rem;letter-spacing:.06em;opacity:.85;margin-bottom:6px}
+.contact-form input:not([type=radio]),.contact-form select,.contact-form textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(248,245,238,.6);color:var(--cream);font:inherit;padding:8px 2px;outline:none;border-radius:0}
+.contact-form textarea{border:1px solid rgba(248,245,238,.6);padding:10px;resize:vertical}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--cream)}
+.contact-form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--cream) 50%),linear-gradient(135deg,var(--cream) 50%,transparent 50%);background-position:calc(100% - 14px) 55%,calc(100% - 9px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.contact-form select option{color:var(--ink)}
+.contact-form ::placeholder{color:rgba(248,245,238,.45)}
+.contact-form fieldset{border:0;display:flex;flex-wrap:wrap;gap:10px 26px}
+.contact-form fieldset legend{width:100%}
+.check{display:flex;align-items:center;gap:9px;cursor:pointer}
+.check input{accent-color:var(--cream);width:15px;height:15px}
+.btn-outline{justify-self:start;font:inherit;font-size:.68rem;letter-spacing:.32em;background:transparent;color:var(--cream);border:1px solid var(--cream);padding:15px 36px;cursor:pointer;transition:background .3s,color .3s}
+.btn-outline:hover{background:var(--cream);color:var(--sienna)}
+.form-note{font-style:italic}
+.contact-side{padding-top:20px}
+.contact-side .lace{margin:0 18px}
+.contact-side img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.contact-details{margin-top:46px;display:grid;grid-template-columns:auto 1fr;gap:16px 24px}
+.contact-details dt{opacity:.7}
+.contact-details dd a{border-bottom:1px solid rgba(248,245,238,.4);padding-bottom:2px;text-transform:none;letter-spacing:.06em;font-size:.85rem}
+
 /* reveal on scroll */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
 .reveal.in{opacity:1;transform:none}
@@ -175,6 +215,9 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- small screens ---------- */
 @media (max-width:760px){
+  .contact-grid{grid-template-columns:1fr}
+  .contact-form .two{grid-template-columns:1fr}
+  .pf-1,.pf-3{margin-top:0}
   .hero-foot{grid-template-columns:1fr;justify-items:center;row-gap:14px}
   .hf-mail,.hf-place{justify-self:center}
   .insta-grid{grid-template-columns:repeat(3,1fr);gap:6px}
