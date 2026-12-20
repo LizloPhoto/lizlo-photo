@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lizlo Photo</title>
+<meta name="description" content="Lizlo Photo — portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..700,100,1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Lizlo<small class="caps">Photo</small></a>
+  <nav class="nav caps">
+    <div class="has-sub">
+      <a href="index.html#work" aria-current="page">Work</a><button class="sub-toggle" aria-expanded="false" aria-label="Show work categories">+</button>
+      <ul class="sub">
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="portraits.html">Portraits</a></li>
+        <li><a href="commercial.html">Commercial</a></li>
+        <li><a href="events.html">Events</a></li>
+      </ul>
+    </div>
+    <a href="about.html">About</a>
+    <a href="index.html#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="intro" aria-hidden="true">
+  <div class="intro-inner">
+    <div class="intro-name">Lizlo</div>
+    <div class="intro-frame">
+      <img src="images/photo-01.jpg" alt="">
+      <img src="images/photo-04.jpg" alt="">
+      <img src="images/photo-06.jpg" alt="">
+      <img src="images/photo-08.jpg" alt="">
+      <img src="images/photo-02.jpg" alt="">
+      <img src="images/photo-10.jpg" alt="">
+      <img src="images/photo-12.jpg" alt="">
+      <img src="images/photo-05.jpg" alt="">
+    </div>
+    <div class="intro-tag caps">Photo</div>
+  </div>
+</div>
+
+<main>
+<section class="hero">
+  <div class="stage" aria-label="Featured photographs">
+    <img src="images/photo-01.jpg" alt="Placeholder photo" data-caption="Morning light">
+    <img src="images/photo-02.jpg" alt="Placeholder photo" data-caption="Untitled, film">
+    <img src="images/photo-03.jpg" alt="Placeholder photo" data-caption="Field in June" loading="lazy">
+    <img src="images/photo-04.jpg" alt="Placeholder photo" data-caption="Portrait study" loading="lazy">
+    <img src="images/photo-05.jpg" alt="Placeholder photo" data-caption="The long table" loading="lazy">
+    <img src="images/photo-06.jpg" alt="Placeholder photo" data-caption="Window" loading="lazy">
+    <img src="images/photo-07.jpg" alt="Placeholder photo" data-caption="Coastline" loading="lazy">
+    <img src="images/photo-08.jpg" alt="Placeholder photo" data-caption="Sunday" loading="lazy">
+    <img src="images/photo-09.jpg" alt="Placeholder photo" data-caption="Olive grove" loading="lazy">
+    <img src="images/photo-10.jpg" alt="Placeholder photo" data-caption="Her mother's dress" loading="lazy">
+    <img src="images/photo-11.jpg" alt="Placeholder photo" data-caption="After the rain" loading="lazy">
+    <img src="images/photo-12.jpg" alt="Placeholder photo" data-caption="Evening walk" loading="lazy">
+    <button class="zone prev" aria-label="Previous photo"></button>
+    <button class="zone next" aria-label="Next photo"></button>
+  </div>
+  <div class="hero-meta caps">
+    <span class="caption"></span>
+    <span class="arrows"><button data-prev aria-label="Previous">Prev</button><span class="counter"><b>01</b> / <span>12</span></span><button data-next aria-label="Next">Next</button></span>
+  </div>
+  <div class="hero-foot caps">
+    <a class="hf-mail" href="mailto:hello@example.com">hello@example.com</a>
+    <span class="icons">
+      <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor" stroke="none"/></svg></a>
+      <a href="mailto:hello@example.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1"/><path d="M4 6.5l8 6 8-6"/></svg></a>
+      <a href="sms:+10000000000" aria-label="Text me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H10l-4.5 3.5v-3.5h-1a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/><path d="M8 10h8M8 12.8h5"/></svg></a>
+    </span>
+    <span class="hf-place">Based in your city</span>
+  </div>
+</section>
+
+<section class="block olive portfolio-cell" id="work">
+  <div class="pf-grid">
+    <a class="pf pf-1" href="personal.html"><figure><img src="images/photo-01.jpg" alt="Personal portfolio" loading="lazy"></figure><span>Personal</span></a>
+    <a class="pf pf-2" href="portraits.html"><figure><img src="images/photo-04.jpg" alt="Portraits portfolio" loading="lazy"></figure><span>Portraits</span></a>
+    <a class="pf pf-3" href="commercial.html"><figure><img src="images/photo-03.jpg" alt="Commercial portfolio" loading="lazy"></figure><span>Commercial</span></a>
+    <a class="pf pf-4" href="events.html"><figure><img src="images/photo-10.jpg" alt="Events portfolio" loading="lazy"></figure><span>Events</span></a>
+  </div>
+</section>
+
+<section class="reviews-split" id="reviews" aria-label="Kind words">
+  <div class="r-panel">
+    <h2 class="caps">Kind words</h2>
+    <div class="r-slides">
+    <div class="r-slide active">
+      <blockquote>&ldquo;Sample review one. Paste a client&rsquo;s words here: what the session felt like, and how it felt to see the photographs.&rdquo;</blockquote>
+      <cite class="caps">Client name</cite>
+    </div>
+    <div class="r-slide">
+      <blockquote>&ldquo;Sample review two. A second client&rsquo;s words go here. Longer reviews are fine; the panel makes room.&rdquo;</blockquote>
+      <cite class="caps">Client name</cite>
+    </div>
+    <div class="r-slide">
+      <blockquote>&ldquo;Sample review three. A third client&rsquo;s words go here.&rdquo;</blockquote>
+      <cite class="caps">Client name</cite>
+    </div>
+    </div>
+    <div class="r-arrows"><button data-rprev aria-label="Previous review">&larr;</button><button data-rnext aria-label="Next review">&rarr;</button></div>
+  </div>
+  <div class="r-photo">
+    <img class="active" src="images/photo-04.jpg" alt="Placeholder photo of a client" loading="lazy">
+    <img class="" src="images/photo-08.jpg" alt="Placeholder photo of a client" loading="lazy">
+    <img class="" src="images/photo-12.jpg" alt="Placeholder photo of a client" loading="lazy">
+  </div>
+</section>
+
+<section class="block slate" id="contact">
+  <div class="inquire reveal">
+    <span class="caps">Inquiries</span>
+    <h2>Let&rsquo;s make something<br>worth keeping.</h2>
+    <p>Now booking for 2027. Tell me a little about you, your date and the place you have in mind.</p>
+    <a class="btn caps" href="mailto:hello@example.com">Get in touch</a>
+  </div>
+</section>
+
+<section class="insta" aria-label="Instagram">
+  <div class="insta-head reveal">
+    <span class="script">follow along</span>
+    <a class="caps" href="https://www.instagram.com/" target="_blank" rel="noopener">@yourhandle on Instagram</a>
+  </div>
+  <!-- Live feed: replace this grid with your Behold or LightWidget embed code. -->
+  <div class="insta-grid">
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-02.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-05.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-07.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-09.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-11.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-12.jpg" alt="" loading="lazy"></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer caps">
+  <span>&copy; 2026 Lizlo Photo</span>
+  <span><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="mailto:hello@example.com">hello@example.com</a></span>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
