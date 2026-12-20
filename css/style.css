@@ -61,14 +61,14 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- color blocks ---------- */
 .block{padding:clamp(90px,14vh,160px) 6vw;position:relative}
-.block.slate{background-color:var(--slate);color:var(--cream)}
-.block.olive{background-color:var(--olive);color:var(--cream)}
+.block.slate{background:var(--slate) url(../images/linen-slate.jpg);color:var(--cream)}
+.block.olive{background:var(--olive) url(../images/linen-olive.jpg);color:var(--cream)}
 /* paper texture: soft cloudy mottling + fine film grain, and a gentle hairline frame */
 .block.slate,.block.olive,.tex{isolation:isolate;border:2px solid rgba(70,58,50,.75)}
 .block.olive{border:3px solid var(--slate)}
 .block.slate{border:3px solid var(--olive)}
 .block.slate+.block,.block.olive+.block,.block+.block.slate,.block+.block.olive{margin-top:6px}
-.block.slate::before,.block.olive::before,.tex::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+.tex::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
   opacity:.14;mix-blend-mode:multiply} /* texture strength: raise or lower this opacity */
 .block.paper{background:var(--paper)}
@@ -113,7 +113,7 @@ a{color:inherit;text-decoration:none}
 .sub a{display:inline-block}
 
 /* reviews: colored panel + full-bleed photo, one review at a time */
-.reviews-split{display:grid;grid-template-columns:38% 1fr;min-height:88vh;margin:6px 0}
+.reviews-split{display:grid;grid-template-columns:38% 1fr;min-height:88vh;margin:0 0 6px}
 .r-panel{background:var(--cream);color:var(--ink);border:2px solid var(--sienna);border-right:0;position:relative;padding:44px 4vw 56px;display:flex;flex-direction:column;border-right:0}
 .r-panel h2{font-weight:500}
 .r-slides{position:relative;flex:1;display:grid;margin:60px 0 26px}
@@ -260,4 +260,4 @@ body.contact-page .site-footer{color:rgba(248,245,238,.75)}
 }
 
 /* contact: Ken's small drawing in place of a photo */
-.hand-walk{--m:url(../images/walking.svg);height:clamp(180px,26vh,260px);aspect-ratio:525/1371;margin:10px auto 40px;color:var(--cream)}
+.hand-walk{--m:url(../images/walking.svg);height:clamp(130px,18vh,180px);aspect-ratio:525/1371;margin:10px auto 40px;color:var(--cream)}
