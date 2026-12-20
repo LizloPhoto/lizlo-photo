@@ -143,11 +143,9 @@ a{color:inherit;text-decoration:none}
 .pf-1 img,.pf-3 img{aspect-ratio:3/2}
 .pf-2 img,.pf-4 img{aspect-ratio:2/3}
 
-/* film frame: black film-scan edge with rounded gate corners (all four portfolio frames) */
-.film{background:#161412;padding:12px 12px 20px;border-radius:2px;box-shadow:0 0 0 1px rgba(22,20,18,.5)}
-.film img{border-radius:10px/8px;display:block}
-.pf .film img,.pf:hover .film img{transform:none;transition:opacity .6s var(--ease)}
-.pf:hover .film img{opacity:.9}
+/* portfolio frames: thin white line flush with the photo */
+.film{border:1.5px solid #FBF9F4}
+.film img{display:block}
 /* other frames: cream line, lace (contact photo) */
 .line-frame{outline:1.5px solid var(--cream);outline-offset:7px}
 .lace{border:40px solid transparent;border-image:url(../images/lace.svg) 40 round}
@@ -260,3 +258,6 @@ body.contact-page .site-footer{color:rgba(248,245,238,.75)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* contact: Ken's small drawing in place of a photo */
+.hand-walk{--m:url(../images/walking.svg);height:clamp(180px,26vh,260px);aspect-ratio:525/1371;margin:10px auto 40px;color:var(--cream)}
