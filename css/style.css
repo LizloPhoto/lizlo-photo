@@ -154,6 +154,12 @@ a{color:inherit;text-decoration:none}
 .hero.gallery{min-height:auto;padding-top:10px}
 .more{margin-top:70px;color:var(--ink-soft)}
 .viewer{display:flex;flex-direction:column;align-items:center;width:100%}
+/* two shoots side by side in one section */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:4vw;width:min(92vw,1300px);align-items:start}
+.pair .stage{width:100%;height:min(62vh,720px)}
+.pair .hero-meta{width:100%;gap:16px}
+.pair .caption{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:760px){.pair{grid-template-columns:1fr;row-gap:70px}.pair .caption{white-space:normal}}
 .more-work{text-align:center;margin:60px auto 110px}
 /* titled sets on a category page (Graduation, Engagement...) */
 .set{padding-top:40px;padding-bottom:40px}
