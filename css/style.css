@@ -159,6 +159,8 @@ a{color:inherit;text-decoration:none}
 .set{padding-top:40px;padding-bottom:40px}
 .set+.set{padding-top:110px}
 .set-title{font-weight:400;font-size:.82rem;letter-spacing:.34em;text-transform:uppercase;color:var(--olive);margin:0 0 28px}
+.set-title:has(+.set-sub){margin-bottom:8px}
+.set-sub{font-style:italic;font-size:1.15rem;letter-spacing:.04em;color:var(--ink-soft);margin:0 0 28px}
 .more a:hover{color:var(--ink)}
 
 /* bottom row of the first screen: email, icons, place */
