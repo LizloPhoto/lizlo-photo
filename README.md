@@ -12,7 +12,7 @@ Plain HTML/CSS/JS, no build step, so it runs as-is on GitHub Pages.
 Add `?nointro` to the URL to skip the intro while editing. The intro plays once per browser tab.
 
 ## Your details
-Your email, phone (for the text icon), Instagram link and handle are placeholders (hello@example.com, +10000000000, @yourhandle). Search the .html files for them and replace.
+Your email, phone (for the text icon), Instagram link and handle are set in the generator (build.py constants EMAIL, PHONE, IG_URL, HANDLE). To change them by hand, search the .html files for the current values and replace.
 
 ## Live Instagram feed
 GitHub Pages can't pull your feed by itself. Make a free feed at behold.so or lightwidget.com, connect your Instagram, and paste the embed code where the comment "Live feed" sits in each page (it replaces the six placeholder tiles).
