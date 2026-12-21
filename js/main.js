@@ -33,7 +33,7 @@
       i=(n+imgs.length)%imgs.length;
       imgs[i].classList.add('active');
       cur.textContent=pad(i+1);
-      if(cap) cap.textContent=imgs[i].dataset.caption||'';
+      if(cap&&!cap.hasAttribute('data-fixed')) cap.textContent=imgs[i].dataset.caption||'';
     };
     show(0);
     stage.querySelector('.zone.prev').addEventListener('click',()=>show(i-1));
