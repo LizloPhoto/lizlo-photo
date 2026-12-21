@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Italiana&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..700,100,1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=202612210157">
+<link rel="stylesheet" href="css/style.css?v=202612210211">
 </head>
 <body>
 <header class="site-header">
@@ -77,15 +77,17 @@
     <span class="hand-follow" role="img" aria-label="follow along"></span>
     <a class="caps" href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener">@lizlophoto on Instagram</a>
   </div>
-  <!-- Live feed: replace this grid with your Behold or LightWidget embed code. -->
-  <div class="insta-grid">
-    <a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-02.jpg" alt="" loading="lazy"></a>
-    <a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-05.jpg" alt="" loading="lazy"></a>
-    <a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-07.jpg" alt="" loading="lazy"></a>
-    <a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-09.jpg" alt="" loading="lazy"></a>
-    <a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-11.jpg" alt="" loading="lazy"></a>
-    <a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener" aria-label="Instagram post"><img src="images/photo-12.jpg" alt="" loading="lazy"></a>
+  <!-- Live Instagram feed from Behold (behold.so). Layout and post count are set in the Behold dashboard. -->
+  <div class="insta-feed">
+    <behold-widget feed-id="SwOcN8D0J59O3GaCMsRk"></behold-widget>
   </div>
+  <script>
+    (() => {
+      if(window.__bhldScript)return;window.__bhldScript=true;
+      const d=document,s=d.createElement("script");s.type="module";
+      s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+    })();
+  </script>
 </section>
 </main>
 
@@ -93,6 +95,6 @@
   <span>&copy; 2026 Lizlo Photo</span>
   <span><a href="https://www.instagram.com/lizlophoto/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="mailto:knndlong@gmail.com">knndlong@gmail.com</a></span>
 </footer>
-<script src="js/main.js?v=202612210157"></script>
+<script src="js/main.js?v=202612210211"></script>
 </body>
 </html>
