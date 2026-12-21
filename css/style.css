@@ -153,6 +153,12 @@ a{color:inherit;text-decoration:none}
 /* category pages */
 .hero.gallery{min-height:auto;padding-top:10px}
 .more{margin-top:70px;color:var(--ink-soft)}
+.viewer{display:flex;flex-direction:column;align-items:center;width:100%}
+.more-work{text-align:center;margin:60px auto 110px}
+/* titled sets on a category page (Graduation, Engagement...) */
+.set{padding-top:40px;padding-bottom:40px}
+.set+.set{padding-top:110px}
+.set-title{font-weight:400;font-size:.82rem;letter-spacing:.34em;text-transform:uppercase;color:var(--olive);margin:0 0 28px}
 .more a:hover{color:var(--ink)}
 
 /* bottom row of the first screen: email, icons, place */
