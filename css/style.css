@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none}
 /* ---------- hero: one photo at a time ---------- */
 .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:100px 5vw 28px;position:relative}
 .stage{position:relative;height:min(64vh,740px);width:min(90vw,1150px);cursor:pointer}
-.stage img{position:absolute;inset:0;margin:auto auto 0;max-height:100%;max-width:100%;object-fit:contain;opacity:0;transition:opacity .9s var(--ease)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:0;transition:opacity .9s var(--ease)}
 .stage img.active{opacity:1}
 .stage .zone{background:none;border:0;position:absolute;top:0;bottom:0;width:50%}
 .stage .zone.prev{left:0;cursor:w-resize}.stage .zone.next{right:0;cursor:e-resize}
